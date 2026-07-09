@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+node_modules/
+dist/
+build/
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+
