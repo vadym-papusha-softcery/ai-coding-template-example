@@ -31,7 +31,6 @@ Numbers are one sequence across `next/` and `done/`, zero-padded to three digits
 ## Rules
 
 - Keep task files concise.
-- Put durable architecture rules in `docs/refs/`, not in task files.
+- Put durable project-specific rules in refs, not in task files.
 - Do not leave stale implementation notes in production code.
 - A task is done only when its acceptance checks are true.
-

@@ -16,8 +16,8 @@ Confirm the target outcome before moving deeper if the scope is unclear.
 
 ### 2. Read references
 
-Read `CLAUDE.md`, `docs/refs/architecture.md`, `docs/refs/testing.md`, and any relevant task file.
-If a needed reference is missing, call it out.
+Read `CLAUDE.md`, any relevant task file, and any project-specific refs under `docs/refs/` when they exist.
+If a needed project reference is missing, call it out.
 
 ### 3. Map terrain
 
@@ -29,7 +29,7 @@ Find the smallest surface that can satisfy the request.
 Present at least two viable designs when there is a meaningful tradeoff.
 For each option, include:
 
-- layers touched
+- boundaries touched
 - data flow
 - concurrency and failure risks
 - test strategy
@@ -48,4 +48,3 @@ Keep the plan small enough to review.
 ### 7. Stop
 
 Wait for explicit approval before implementation.
-

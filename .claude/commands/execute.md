@@ -13,7 +13,7 @@ Identify the expected behavior, files likely touched, and acceptance checks.
 
 ### 2. Read references
 
-Read `CLAUDE.md`, `docs/refs/architecture.md`, `docs/refs/testing.md`, and any matching task file.
+Read `CLAUDE.md`, any matching task file, and any project-specific refs under `docs/refs/` when they exist.
 
 ### 3. Inspect worktree
 
@@ -29,14 +29,14 @@ Otherwise continue.
 ### 5. Implement
 
 Make the smallest production-ready change that satisfies the plan.
-Keep controllers thin, use cases framework-free, domain pure, and infrastructure isolated.
-Enforce invariants in the domain or at a single application chokepoint.
-Guard writes with transactions, locks, unique constraints, or idempotency where needed.
+Follow the target project's architecture and naming conventions.
+Enforce rules at the correct project-owned boundary.
+Guard write paths with transactions, locks, unique constraints, idempotency, or the project's equivalent pattern when needed.
 
 ### 6. Verify
 
 Run focused checks for the changed surface.
-Prefer domain and application tests for business behavior.
+Prefer the lowest-level test that proves the behavior.
 Run lint/type checks when the touched code requires them.
 
 ### 7. Receipt
@@ -47,4 +47,3 @@ Report:
 - checks run
 - behavior delivered
 - risks or follow-ups
-

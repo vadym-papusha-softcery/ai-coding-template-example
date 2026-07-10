@@ -1,5 +1,5 @@
 ---
-description: Create or update a stable architecture reference under docs/refs.
+description: Create or update a stable project-specific reference under docs/refs.
 ---
 
 Write a reference for the system: $ARGUMENTS.
@@ -13,7 +13,7 @@ Say what is in scope and out of scope.
 
 ### 2. Read existing refs
 
-Read `CLAUDE.md`, `docs/refs/architecture.md`, and any overlapping file in `docs/refs/`.
+Read `CLAUDE.md` and any overlapping file in `docs/refs/` when that directory exists.
 Do not duplicate existing rules.
 
 ### 3. Inspect implementation
@@ -48,9 +48,9 @@ Use this shape:
 
 ### 6. Cross-link
 
-Add a one-line link from `docs/refs/architecture.md` when the new ref is durable.
+Cross-link from an existing refs index when the project has one.
+If the project has no refs index, skip this step.
 
 ### 7. Receipt
 
 Report the ref path, key invariants, and any implementation drift found.
-

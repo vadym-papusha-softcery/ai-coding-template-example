@@ -15,9 +15,6 @@ ai-coding-example/
   docs/
     ai-coding-workflow.md
     setup.md
-    refs/
-      architecture.md
-      testing.md
     tasks/
       README.md
       _template.md
@@ -31,8 +28,10 @@ It contains the minimum files a production codebase needs before agents start ch
 
 - `CLAUDE.md` - project-level operating rules.
 - `.claude/commands/` - repeatable commands for design, implementation, audit, and reference docs.
-- `docs/refs/` - stable architecture and quality references agents must read before making decisions.
 - `docs/tasks/` - a file-based work board for planned, ready, and completed work.
+
+Project-specific architecture, testing, domain, and infrastructure refs are intentionally not included.
+Create them inside the target project when that project needs them.
 
 ## Workflow
 
@@ -50,4 +49,3 @@ repeat
 ```
 
 Start with `docs/setup.md`, then read `docs/ai-coding-workflow.md`.
-

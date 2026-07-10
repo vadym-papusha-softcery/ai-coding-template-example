@@ -33,7 +33,7 @@ Use `/execute <task-or-plan>` after the design is approved.
 
 Execution must:
 
-- read the relevant refs
+- read project-specific refs when present
 - inspect the worktree
 - preserve unrelated changes
 - make the smallest correct change
@@ -61,9 +61,8 @@ If audit finds issues:
 Work is done when:
 
 - behavior matches the task
-- domain invariants are enforced
-- concurrency risk is addressed
+- project-specific rules are followed
+- concurrency and failure risks are addressed when relevant
 - focused tests or checks passed
 - no unrelated changes were introduced
 - the task file can move to `docs/tasks/done/`
-

@@ -9,7 +9,6 @@ target-project/
     settings.json
     commands/
   docs/
-    refs/
     tasks/
 ```
 
@@ -17,7 +16,7 @@ target-project/
 
 1. Copy `CLAUDE.md`, `.claude/`, and `docs/` into the target repository.
 2. Edit `CLAUDE.md` so the project description, stack, and architecture match the real codebase.
-3. Replace example refs in `docs/refs/` with project-specific rules.
+3. Add project-specific refs under `docs/refs/` only when the project needs them.
 4. Keep `.claude/settings.local.json` out of git.
 5. Run Claude Code from the repository root.
 6. Start new work with `/design`, implement with `/execute`, review with `/audit`.
@@ -26,8 +25,7 @@ target-project/
 
 - Project name and product context in `CLAUDE.md`.
 - Approved shell commands in `.claude/settings.json`.
-- Architecture invariants in `docs/refs/architecture.md`.
-- Test strategy in `docs/refs/testing.md`.
+- Project-specific architecture, testing, domain, and infrastructure refs.
 - Task template fields in `docs/tasks/_template.md`.
 
 ## What not to copy from source projects
@@ -37,4 +35,3 @@ target-project/
 - Domain-specific specs that do not apply to the new project.
 - Generated output.
 - Personal Claude settings.
-

@@ -30,11 +30,10 @@ Locks, transactions, idempotency, unique constraints, retries, or why they are n
 ## Done When
 
 - Behavior is implemented.
-- Relevant domain/application tests pass.
+- Relevant tests or checks pass.
 - Required lint/type/build checks pass.
 - Audit findings are resolved or explicitly accepted.
 
 ## Notes
 
 Temporary notes, decisions, links, and blockers.
-
